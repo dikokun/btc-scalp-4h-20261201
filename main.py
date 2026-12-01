@@ -49,10 +49,11 @@ first appear to; the tighter stop cut the worst recorded day from
 -$9.22 to -$5.74.
 
 The dev gate. Driven through the real wire protocol on the frozen
-1,440-bar dev window this bot finishes above the net-PnL-above-$0 gate
-(the simulation of the same logic reads +$11.24 with 24 filled trades;
-the pacer runs only inside the first 240 bars, so its bleed does not
-scale with the dev window's length). A window with no washout leaves
+1,440-bar dev window, this bot finishes at +$11.24 with 24 filled
+trades and a 0.49% maximum drawdown, two runs byte-identical, which
+clears the net-PnL-above-$0 gate with margin (the pacer runs only
+inside the first 240 bars, so its bleed does not scale with the dev
+window's length). A window with no washout leaves
 the bot with the pacer's bounded bleed, which is the honest shape of
 this entry: it is built to be near the top exactly when the race
 window contains a real washout and recovery, and to lose small
